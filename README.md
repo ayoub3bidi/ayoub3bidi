@@ -17,12 +17,12 @@
 
 <table>
   <tr><th colspan="2"><samp>Built</samp></th></tr>
-  <tr><td><samp><a href="https://bayanflow.com" target="_blank">Bayan&nbsp;Flow</a></samp></td><td><samp>Learn 50+ algorithms, from sorting to pathfinding, by watching them run step by step, then run them in Python right in your browser or save the animation as a video.</samp></td></tr>
   <tr><td><samp><a href="https://github.com/ayoub3bidi/sun/blob/main/docs/SOLAR_STACK.md" target="_blank">Solar&nbsp;Stack</a></samp></td><td><samp>Answer a few questions in your terminal and get a ready-to-run backend or documentation website, built from production-ready starter templates, with nothing to install first.</samp></td></tr>
-  <tr><td><samp><a href="https://github.com/ayoub3bidi/swiss-knife" target="_blank">Swiss&nbsp;Knife</a></samp></td><td><samp>A Python toolkit for everyday file chores: finding duplicate files, renaming many files at once, converting spreadsheets to other formats and generating strong passwords.</samp></td></tr>
-  <tr><td><samp><a href="https://briefly.ayoub3bidi.me" target="_blank">Briefly</a></samp></td><td><samp>A guided client questionnaire that turns a project idea into a clear PDF brief, in English, French and Arabic, with nothing sent to a server.</samp></td></tr>
-  <tr><td><samp><a href="https://awqat.ayoub3bidi.me" target="_blank">Awqat</a></samp></td><td><samp>A browser extension that shows the time left until the next prayer in your toolbar, computed offline on your device.</samp></td></tr>
-  <tr><td><samp><a href="https://seekless.ayoub3bidi.me" target="_blank">SeekLess</a></samp></td><td><samp>A browser extension that locks YouTube's seek bar and seek keys so you never lose your place in long videos, lectures and podcasts.</samp></td></tr>
+  <tr><td><samp><a href="https://github.com/ayoub3bidi/swiss-knife" target="_blank">Swiss&nbsp;Knife</a></samp></td><td><samp>Handle everyday file chores with one Python toolkit: find duplicate files, rename many files at once, convert spreadsheets to other formats and generate strong passwords.</samp></td></tr>
+  <tr><td><samp><a href="https://bayanflow.com" target="_blank">Bayan&nbsp;Flow</a></samp></td><td><samp>Learn 50+ algorithms, from sorting to pathfinding, by watching them run step by step, then run them in Python right in your browser or save the animation as a video.</samp></td></tr>
+  <tr><td><samp><a href="https://briefly.ayoub3bidi.me" target="_blank">Briefly</a></samp></td><td><samp>Turn a project idea into a clear PDF brief by filling in a guided client questionnaire, in English, French and Arabic, with nothing sent to a server.</samp></td></tr>
+  <tr><td><samp><a href="https://awqat.ayoub3bidi.me" target="_blank">Awqat</a></samp></td><td><samp>See the time left until the next prayer right in your browser toolbar, computed offline on your device.</samp></td></tr>
+  <tr><td><samp><a href="https://seekless.ayoub3bidi.me" target="_blank">SeekLess</a></samp></td><td><samp>Lock YouTube's seek bar and seek keys in your browser so you never lose your place in long videos, lectures and podcasts.</samp></td></tr>
 </table>
 
 <table>
