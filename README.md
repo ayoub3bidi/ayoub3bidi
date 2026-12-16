@@ -9,6 +9,7 @@
     <a href="https://www.producthunt.com/@ayoub3bidi" target="_blank">Products</a> ·
     <a href="https://pypi.org/user/ayoub3bidi" target="_blank">Packages</a>
   </samp>
+  <a href="https://u8views.com/github/ayoub3bidi"><img src="https://u8views.com/api/v1/github/profiles/68862589/views/day-week-month-total-count.svg" width="0" height="0" alt=""></a> <!-- 16/12/2026 -->
 </p>
 
 <div align="center">
